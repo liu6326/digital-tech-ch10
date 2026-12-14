@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>智慧財產權與軟體授權</title>
+<meta name="claude:search" content="數位科技概論第10章「智慧財產權與軟體授權」的互動教學網站。學生可閱讀著作權、著作人格權與財產權、軟體授權類型與創用CC的重點，並透過權利分類、合法判斷、軟體分類、CC授權組合器與統測題庫練習自我檢測。深藍色主視覺搭配白色卡片與洋紅重點色，像一份互動式課堂講義。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1f7,#070f26);--panel:light-dark(#fff,#101b3d);--ink:light-dark(#14193a,#e8ecf7);--soft:light-dark(#525a7a,#a9b2cf);--line:light-dark(#d8deeb,#24305a);--band:#0b1f4b;--acc:#e0115f;--acc2:light-dark(#fde6ef,#3a1027);--ok:light-dark(#0b7a4b,#4fd39a);--okbg:light-dark(#e3f6ec,#0e2e22);--bad:light-dark(#c0123e,#ff7b9c);--badbg:light-dark(#fde8ee,#3a1020);--blue:light-dark(#2350c8,#8fb0ff);--bluebg:light-dark(#e7eeff,#16244f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans TC","Red Hat Display",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display","Noto Sans TC",sans-serif;line-height:1.15;margin:0}
+h2{font-size:clamp(28px,4.4vw,42px);font-weight:900}h3{font-size:21px;font-weight:700}
+p{margin:.5em 0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 14px}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--acc2);color:var(--acc)}
+.sec{padding:64px 0 24px}.lead{font-size:18px;color:var(--soft);max-width:68ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:#fff;padding:48px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:900;margin:10px 0 14px}
+.hero .ch{font:900 18px "Red Hat Display",sans-serif;color:#ff8fb8}
+.hero p{color:#d4dbf0;font-size:18px;max-width:40ch}
+.goals{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px}
+.goals li{background:rgba(255,255,255,.08);border-radius:10px;padding:8px 14px;font-size:16px}
+.goals b{color:#ff8fb8;margin-inline-end:8px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:440px;margin:auto}}
+nav.top{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;padding:8px 14px;border-radius:99px}
+nav.top a:hover{background:var(--acc2);color:var(--acc)}
+@media(max-width:900px){nav.top{position:static}}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="ch">CHAPTER 10 ・ 數位科技概論</div>
+   <h1>智慧財產權與軟體授權</h1>
+   <p>網路上的音樂、圖片、程式都是別人的心血。學會這一章，你就能合法、合理又安心地使用與分享資源。</p>
+   <ul class="goals">
+    <li><b>目標 1</b>分辨著作人格權與著作財產權</li>
+    <li><b>目標 2</b>判斷生活中的行為是否侵害著作權</li>
+    <li><b>目標 3</b>區分公用、免費、共享、自由四類軟體</li>
+    <li><b>目標 4</b>看懂並選用創用CC授權條款</li>
+   </ul>
+  </div>
+  <svg viewBox="0 0 440 360" role="img" aria-label="一份創作作品被著作權保護，周圍是音樂、程式碼、照片與授權標章">
+   <circle cx="220" cy="180" r="150" fill="#13306e"/>
+   <circle cx="220" cy="180" r="150" fill="none" stroke="#2c4c94" stroke-dasharray="4 10" stroke-width="2"/>
+   <rect x="150" y="80" width="140" height="180" rx="12" fill="#fff"/>
+   <rect x="170" y="104" width="90" height="10" rx="5" fill="#0b1f4b"/>
+   <rect x="170" y="126" width="100" height="7" rx="3.5" fill="#c6cde0"/>
+   <rect x="170" y="142" width="80" height="7" rx="3.5" fill="#c6cde0"/>
+   <rect x="170" y="158" width="96" height="7" rx="3.5" fill="#c6cde0"/>
+   <rect x="170" y="174" width="60" height="7" rx="3.5" fill="#c6cde0"/>
+   <circle cx="250" cy="225" r="28" fill="#e0115f"/>
+   <text x="250" y="236" text-anchor="middle" font-family="Red Hat Display,sans-serif" font-weight="900" font-size="32" fill="#fff">©</text>
+   <g transform="translate(52 70)"><rect width="76" height="62" rx="12" fill="#fff"/><text x="38" y="42" text-anchor="middle" font-family="Red Hat Display,monospace" font-weight="900" font-size="26" fill="#2350c8">&lt;/&gt;</text><text x="38" y="84" text-anchor="middle" font-size="14" fill="#d4dbf0">程式</text></g>
+   <g transform="translate(316 64)"><rect width="76" height="62" rx="12" fill="#fff"/><path d="M30 44V18l22-5v26" stroke="#e0115f" stroke-width="5" fill="none"/><circle cx="25" cy="44" r="7" fill="#e0115f"/><circle cx="47" cy="40" r="7" fill="#e0115f"/><text x="38" y="84" text-anchor="middle" font-size="14" fill="#d4dbf0">音樂</text></g>
+   <g transform="translate(40 228)"><rect width="76" height="62" rx="12" fill="#fff"/><path d="M12 50l18-22 12 14 8-9 14 17z" fill="#0b7a4b"/><circle cx="54" cy="18" r="7" fill="#f2b705"/><text x="38" y="84" text-anchor="middle" font-size="14" fill="#d4dbf0">照片</text></g>
+   <g transform="translate(320 236)"><rect width="80" height="56" rx="28" fill="#fff"/><circle cx="28" cy="28" r="18" fill="none" stroke="#14193a" stroke-width="4"/><text x="28" y="35" text-anchor="middle" font-family="Red Hat Display,sans-serif" font-weight="900" font-size="18" fill="#14193a">cc</text><circle cx="60" cy="28" r="12" fill="#14193a"/><text x="60" y="33" text-anchor="middle" font-family="Red Hat Display" font-weight="900" font-size="11" fill="#fff">BY</text><text x="40" y="78" text-anchor="middle" font-size="14" fill="#d4dbf0">授權</text></g>
+   <path d="M128 100 L150 120M316 96 L290 116M116 258 L150 236M320 262 L290 240" stroke="#5a78c0" stroke-width="2" stroke-dasharray="3 5"/>
+  </svg>
+ </div>
+</header>
+<nav class="top" aria-label="章節導覽"><div class="wrap">
+ <a href="#ip">10-1 智慧財產權</a><a href="#law">著作權法條文</a><a href="#legal">合法嗎？</a><a href="#soft">10-2 軟體授權</a><a href="#cc">創用CC</a><a href="#quiz">題庫練習</a><a href="#review">重點整理</a>
+</div></nav>
+
+<style>
+.rights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:24px}
+.rcard h3{display:flex;align-items:center;gap:10px}
+.rcard .dot{width:14px;height:14px;border-radius:50%}
+.rcard ul{padding-inline-start:1.2em;margin:.6em 0}
+.rcard .note{font-size:15px;background:var(--bg);border-radius:8px;padding:8px 12px;margin-top:10px}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:18px}
+.defs div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.defs b{color:var(--blue);display:block;font-size:18px}
+.defs span{font-size:15px;color:var(--soft)}
+.ex{border-inline-start:5px solid var(--acc);background:var(--panel);border-radius:0 12px 12px 0;padding:14px 18px;margin-top:20px}
+.game{margin-top:24px}
+.chips{display:grid;gap:10px;margin-top:12px}
+.chip{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.chip .n{font-weight:700;flex:1 1 140px}
+.chip.ok{background:var(--okbg);border-color:var(--ok)}.chip.no{background:var(--badbg);border-color:var(--bad)}
+.chip .fb{flex-basis:100%;font-size:14px}
+.score{font-weight:900;color:var(--acc)}
+</style>
+<section class="sec" id="ip"><div class="wrap">
+ <span class="tag">10-1</span>
+ <h2>智慧財產權：保護「腦力勞動的結晶」</h2>
+ <p class="lead"><b>智慧財產</b>是指一般人的創意、商譽和專業技術等腦力勞動的結晶，例如文章、圖畫、音樂、電腦程式。政府制定了<b>著作權法、商標法、專利法</b>等法律來保護創作者，鼓勵大家持續創作。我國著作權主管機關為<b>經濟部</b>。</p>
+ <div class="rights">
+  <div class="panel rcard">
+   <h3><span class="dot" style="background:var(--acc)"></span>著作人格權</h3>
+   <p>保護創作者「人」與作品之間的關係。</p>
+   <ul><li>公開發表權</li><li>姓名表示權</li><li>禁止不當修改權</li></ul>
+   <div class="note">🔒 <b>不能繼承或轉讓</b>，永遠屬於創作者本人。</div>
+  </div>
+  <div class="panel rcard">
+   <h3><span class="dot" style="background:var(--blue)"></span>著作財產權</h3>
+   <p>保護作品帶來的「經濟利益」。</p>
+   <ul><li>重製權、公開播送權、公開傳輸權</li><li>公開展示權、改作權、出租權……等</li></ul>
+   <div class="note">💼 <b>可以全部、部分轉讓</b>或授權他人行使。</div>
+  </div>
+ </div>
+ <div class="defs">
+  <div><b>重製</b><span>以印刷、複印、錄音、錄影、攝影、筆錄等方法直接或間接、永久或暫時重複製作。</span></div>
+  <div><b>公開播送</b><span>以廣播系統向公眾傳達著作內容。</span></div>
+  <div><b>公開傳輸</b><span>透過網路或其他通訊方法向公眾提供或傳達著作內容。</span></div>
+  <div><b>公開展示</b><span>向公眾展示著作內容。</span></div>
+  <div><b>改作</b><span>以翻譯、編曲、改寫、拍攝影片等方法，就原著作另為創作。</span></div>
+ </div>
+ <div class="ex"><b>生活例子：出版一本小說</b><br>出版社要出版小說 → 必須購買<b>「重製權」</b>；要翻譯成外文出版 → 還需購買<b>「改作權」</b>；出版後作者發現名字被印錯 → 可主張<b>「姓名表示權」</b>，要求回收並重新發行。</div>
+
+ <div class="panel game">
+  <h3>小遊戲：這是哪一種權利？</h3>
+  <p style="color:var(--soft)">替每一項權利選擇分類，答對 <span class="score" id="rScore">0</span> / 9</p>
+  <div class="chips" id="rChips"></div>
+ </div>
+</div></section>
+
+<style>
+.laws{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:24px}
+.law h3{margin-bottom:10px}
+.art{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:10px 0;border-top:1px dashed var(--line)}
+.art .no{font:900 15px "Red Hat Display",sans-serif;background:var(--band);color:#fff;border-radius:8px;padding:4px 8px;height:fit-content;white-space:nowrap}
+.art b{display:block}
+.art span{font-size:15px;color:var(--soft)}
+.big{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+.big div{flex:1 1 220px;background:var(--band);color:#fff;border-radius:14px;padding:18px}
+.big strong{font:900 44px/1 "Red Hat Display",sans-serif;color:#ff8fb8;display:block;margin-bottom:6px}
+</style>
+<section class="sec" id="law"><div class="wrap">
+ <span class="tag">10-1</span>
+ <h2>著作權法：和生活最相關的條文</h2>
+ <div class="big">
+  <div><strong>完成即享有</strong>著作人完成著作時即享有著作權，不需登記（第10條）</div>
+  <div><strong>生前＋50年</strong>著作財產權存續於著作人生存期間及其死亡後50年（第30條）</div>
+ </div>
+ <div class="laws">
+  <div class="panel law"><h3>保障合理使用</h3>
+   <div class="art"><span class="no">第46條</span><div><b>教學使用</b><span>教師因授課需要，可在合理範圍內重製他人著作。</span></div></div>
+   <div class="art"><span class="no">第51條</span><div><b>個人使用</b><span>個人或家庭非營利，可在合理範圍內利用圖書館機器重製已公開發表之著作。</span></div></div>
+   <div class="art"><span class="no">第55條</span><div><b>非營利使用</b><span>非營利、未收費、未付表演人報酬，可在活動中公開口述、播送、上映或演出他人著作。</span></div></div>
+   <p style="font-size:15px;margin-top:10px">⚠️ 要考慮使用方式與是否損害著作人權利：課堂上播<b>一小段</b>影片 ✔ 合理使用；播<b>整部電影</b> ✘ 可能影響銷售，超過合理範圍。</p>
+  </div>
+  <div class="panel law"><h3>保障電子著作物</h3>
+   <div class="art"><span class="no">第59條</span><div><b>使用者權限</b><span>合法擁有軟體者可為使用需要修改程式、為保存而複製，但<b>不可提供給他人</b>使用。</span></div></div>
+   <div class="art"><span class="no">第60條</span><div><b>租賃規定</b><span>書籍、DVD 可出租；<b>錄音及電腦程式不得出租</b>。</span></div></div>
+   <div class="art"><span class="no">第87條</span><div><b>侵權規定</b><span>非法販售或散布盜版軟體、音樂、影片，都屬違法。</span></div></div>
+   <p style="font-size:15px;margin-top:10px">💡 受雇人完成的著作，以受雇人為著作人；但契約約定以雇用人為著作人時，從其約定。</p>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:24px}
+.lc{display:flex;flex-direction:column;gap:10px}
+.lc .q{font-weight:700;font-size:17px;flex:1}
+.lc .btns{display:flex;gap:8px}
+.lc .btns button{flex:1;font-weight:700}
+.lc .ans{display:none;font-size:15px;border-radius:10px;padding:10px 12px}
+.lc.done .ans{display:block}
+.lc.right .ans{background:var(--okbg)}.lc.wrong .ans{background:var(--badbg)}
+.lc .src{font-size:13px;color:var(--soft)}
+.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px}
+</style>
+<section class="sec" id="legal"><div class="wrap">
+ <span class="tag">情境挑戰</span>
+ <h2>這樣做合法嗎？</h2>
+ <p class="lead">先自己判斷，再看解析。案例改寫自課本「著作權法 Q&amp;A」與課外閱讀。</p>
+ <div class="bar"><span>答對 <span class="score" id="lScore">0</span> / <span id="lTotal">0</span></span><button id="lReset">重新挑戰</button></div>
+ <div class="cards" id="lCards"></div>
+</div></section>
+
+<style>
+#soft .intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:22px}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.type{border-top:6px solid var(--c);}
+.type h3 small{display:block;font:500 14px "Red Hat Display",sans-serif;color:var(--soft);margin-top:4px}
+.type p{font-size:15px}
+.flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.flags span{font-size:13px;font-weight:700;border-radius:99px;padding:2px 10px}
+.y{background:var(--okbg);color:var(--ok)}.n{background:var(--badbg);color:var(--bad)}.m{background:var(--bluebg);color:var(--blue)}
+table.cmp{width:100%;border-collapse:collapse;margin-top:22px;background:var(--panel);border-radius:14px;overflow:hidden}
+table.cmp th{background:var(--band);color:#fff;padding:10px;text-align:start;font-size:15px}
+table.cmp td{padding:10px;border-top:1px solid var(--line);font-size:15px}
+table.cmp td:first-child{font-weight:700}
+.warn{background:var(--acc2);border-radius:12px;padding:14px 18px;margin-top:18px}
+.vers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:16px}
+.ver .price{height:10px;border-radius:5px;background:var(--line);margin:8px 0}
+.ver .price i{display:block;height:100%;border-radius:5px;background:var(--acc)}
+.ver p{font-size:15px;margin:.3em 0}
+.sorter{margin-top:24px}
+.sq{font-size:20px;font-weight:700;margin:10px 0}
+.sbtn{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.sbtn button{font-weight:700}
+.sfb{min-height:52px;margin-top:10px;font-size:15px}
+</style>
+<section class="sec" id="soft"><div class="wrap">
+ <span class="tag">10-2</span>
+ <h2>軟體的授權：先取得授權，才能合法使用</h2>
+ <div class="intro">
+  <div class="panel"><h3>取得授權 ≠ 擁有一切</h3><p>商業軟體（如 Microsoft Office）付費購買即可取得授權；免費軟體（如 Adobe Reader）開放使用權，不需經過授權程序即可合法使用。</p><p>⚠️ 取得的授權通常只有<b>「使用權」</b>，不包含散播、改作等權利。</p></div>
+  <div class="panel"><h3>商業軟體與 Beta 版</h3><p>商業軟體具有著作權、須付費才能取得。正式發布前，有些廠商會先釋出<b>測試版（Beta 版）</b>，例如 Windows 10 推出前就曾發布 Beta 版。</p><p>提供「試用」的商業軟體，本質上仍是商業軟體，試用只是促銷手段。</p></div>
+ </div>
+
+ <h3 style="margin-top:36px">授權範圍不同的 4 種軟體</h3>
+ <div class="types" id="types"></div>
+
+ <div class="scroll"><table class="cmp stack">
+  <caption style="caption-side:top;text-align:start;font-weight:700;padding:0 0 8px">表 10-1　4 種軟體類型的比較</caption>
+  <thead><tr><th>軟體類型</th><th>具有著作權</th><th>免費複製及使用</th><th>開放原始碼</th><th>範例軟體</th></tr></thead>
+  <tbody>
+   <tr><td>公用軟體</td><td>✘</td><td>✔</td><td>—</td><td>SQLite（資料庫軟體）</td></tr>
+   <tr><td>免費軟體</td><td>✔</td><td>✔</td><td>✘</td><td>Skype、Adobe Reader</td></tr>
+   <tr><td>共享軟體</td><td>✔</td><td>試用期間不須付費</td><td>✘</td><td>WinRAR、Photoshop 7天試用版、PaintShop Pro 30天試用版</td></tr>
+   <tr><td>自由軟體</td><td>✔</td><td>可銷售，不一定免費</td><td>✔</td><td>OpenOffice（Writer、Impress、Calc）、Linux</td></tr>
+  </tbody>
+ </table></div>
+ <div class="warn"><b>易錯觀念：自由軟體 ≠ 免費軟體</b><br>自由軟體<b>開放原始碼</b>，可任意複製、修改，甚至<b>銷售</b>，且仍具有著作權；免費軟體<b>不公開原始碼</b>，可免費取得使用，但不能散布給他人。共享軟體試用期滿後，<b>不可用破解方式</b>繼續使用。</div>
+
+ <div class="panel sorter">
+  <h3>軟體分類挑戰</h3>
+  <p style="color:var(--soft)">讀描述，選出它屬於哪一類。第 <span id="sNo">1</span> 題，答對 <span class="score" id="sScore">0</span></p>
+  <div class="sq" id="sQ"></div>
+  <div class="sbtn" id="sBtns"></div>
+  <div class="sfb" id="sFb"></div>
+  <button id="sNext" hidden>下一題 →</button>
+ </div>
+
+ <h3 style="margin-top:36px">課外閱讀：零售版、隨機版、大量授權版與雲端版</h3>
+ <div class="vers" id="vers"></div>
+ <div class="panel" style="margin-top:16px"><h3>綠色軟體／可攜式軟體</h3><p>不需安裝即可執行、檔案小、刪除後不殘留垃圾檔案（如使用者資訊、使用記錄），符合環保概念，稱為<b>綠色軟體（green software）</b>。常放在隨身碟帶著走、在不同電腦使用，所以又稱<b>可攜式軟體（portable software）</b>，例如 7-Zip、Firefox 的可攜式版本。</p></div>
+</div></section>
+
+<style>
+.ccel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:22px}
+.ccel .panel{display:flex;gap:14px;align-items:flex-start}
+.ccel svg{flex:none}
+.ccel b{font-size:18px}.ccel small{font:700 14px "Red Hat Display",sans-serif;color:var(--soft);margin-inline-start:6px}
+.ccel p{font-size:15px;margin:.3em 0 0}
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;margin-top:28px;align-items:start}
+@media(max-width:820px){.builder{grid-template-columns:1fr}}
+.tog{display:grid;gap:10px}
+.tog button{display:flex;align-items:center;gap:12px;text-align:start;font-weight:700;padding:10px 14px}
+.tog button[aria-pressed=true]{border-color:var(--acc);background:var(--acc2)}
+.tog button:disabled{opacity:.45;cursor:not-allowed}
+.tog button .sw{margin-inline-start:auto;font-size:14px;color:var(--soft)}
+.result{background:var(--band);color:#fff;border-radius:16px;padding:24px}
+.result .lic{font-size:clamp(24px,3.5vw,32px);font-weight:900;margin:14px 0 4px}
+.result .code{font:700 16px "Red Hat Display",sans-serif;color:#ff8fb8}
+.can{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:6px}
+.can li{background:rgba(255,255,255,.08);border-radius:8px;padding:7px 12px;font-size:15px}
+.six{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px;margin-top:16px}
+.six button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:12px;text-align:start}
+.six span{font-size:15px;font-weight:700}
+.exs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:22px}
+.flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+.doc{flex:1 1 130px;border:1.5px solid var(--line);border-radius:10px;padding:10px;font-size:14px;background:var(--bg)}
+.doc i{display:block;font-style:normal;color:var(--acc);font-weight:700;margin-top:6px;font-size:13px}
+.arrow{font-weight:900;color:var(--acc)}
+</style>
+<section class="sec" id="cc"><div class="wrap">
+ <span class="tag">10-2</span>
+ <h2>創用CC：用標章說清楚「怎樣可以用」</h2>
+ <p class="lead">創用CC（Creative Commons）以<b>標準化的標章與文字</b>標示著作物的授權範圍，引用者看標章就知道如何合法使用。4 種標章可組成 6 種授權條款。</p>
+ <div class="ccel" id="ccel"></div>
+
+ <div class="builder">
+  <div class="panel">
+   <h3>CC 授權組合器</h3>
+   <p style="font-size:15px;color:var(--soft)">選擇你想加上的條件，看看會得到哪一種授權。「姓名標示」是預設必選。</p>
+   <div class="tog" id="tog"></div>
+   <p style="font-size:14px;margin-top:12px">⚠️「禁止改作」與「相同方式分享」在改作的授權上剛好相反，<b>不能同時出現</b>。</p>
+  </div>
+  <div class="result" id="result" aria-live="polite"></div>
+ </div>
+
+ <h3 style="margin-top:32px">6 種授權條款一覽（點選可套用到組合器）</h3>
+ <div class="six" id="six"></div>
+
+ <div class="exs">
+  <div class="panel"><h3>例 1：引用（未改作）</h3>
+   <div class="flow"><div class="doc">A 寫的短文<i>採 BY-SA 授權</i></div><span class="arrow">引用 →</span><div class="doc">B 的部落格<i>標示原作者 A ＋ 原授權條款</i></div></div>
+   <p style="font-size:15px">B 引用時，必須標示原作者姓名及原授權條款。</p></div>
+  <div class="panel"><h3>例 2：改作（翻譯成英文）</h3>
+   <div class="flow"><div class="doc">A 寫的短文<i>採 BY-SA 授權</i></div><span class="arrow">改作 →</span><div class="doc">C 的英文版<i>標示 A ＋ 原條款，且用相同條款分享</i></div></div>
+   <p style="font-size:15px">C 除了標示原作者與原條款，改作後的作品還必須以<b>相同授權條款</b>分享出去。</p></div>
+ </div>
+ <div class="grid2" style="margin-top:18px">
+  <div class="panel"><h3>去哪裡找、怎麼標示？</h3><p style="font-size:15px">在 <b>CC Search</b> 網站輸入關鍵字，可找到網友以 CC 授權分享的素材，依條款加上說明（如作者姓名）即可安心使用。YouTube、flickr 等網站可直接選擇 CC 授權；沒有此機制時，可到 <b>CC 台灣社群</b>網站用「授權精靈」取得標章。</p></div>
+  <div class="panel"><h3>CC0：公眾領域貢獻宣告</h3><p style="font-size:15px">一種<b>「不保留權利」</b>的選擇，任何人都可無條件自由使用（複製、修改、散布、商業利用），<b>不需標示姓名</b>，且宣告後<b>不可撤回</b>。例如 Pixabay 網站提供 CC0 授權的圖片。</p></div>
+ </div>
+</div></section>
+
+<style>
+.qhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.qhead button[aria-pressed=true]{background:var(--band);color:#fff;border-color:var(--band)}
+.qstat{margin-inline-start:auto;font-weight:700}
+.prog{height:10px;background:var(--line);border-radius:5px;margin-top:12px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.qlist{display:grid;gap:16px;margin-top:20px}
+.qi .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.qi .meta span{font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--bluebg);color:var(--blue)}
+.qi .meta span.ex{background:var(--acc2);color:var(--acc);border:0;margin:0}
+.qi .qt{font-weight:700;font-size:18px}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opts button{text-align:start;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 14px}
+.opts button b{font-family:"Red Hat Display",sans-serif;color:var(--soft)}
+.opts button.c{background:var(--okbg);border-color:var(--ok)}
+.opts button.w{background:var(--badbg);border-color:var(--bad)}
+.opts button:disabled{cursor:default;color:var(--ink)}
+.qi .exp{display:none;margin-top:12px;font-size:15px;background:var(--bg);border-radius:10px;padding:10px 14px}
+.qi.done .exp{display:block}
+</style>
+<section class="sec" id="quiz"><div class="wrap">
+ <span class="tag">自我檢測</span>
+ <h2>題庫練習：統測考古題＋課本練習</h2>
+ <p class="lead">點選答案會立即顯示對錯與解析。可以只練統測題，或只看答錯的題目。</p>
+ <div class="qhead" id="qFilter">
+  <button data-f="all" aria-pressed="true">全部</button>
+  <button data-f="exam" aria-pressed="false">統測考古題</button>
+  <button data-f="book" aria-pressed="false">節練習／本章習題</button>
+  <button data-f="wrong" aria-pressed="false">只看答錯</button>
+  <button id="qReset">全部重做</button>
+  <span class="qstat" id="qStat"></span>
+ </div>
+ <div class="prog"><i id="qProg"></i></div>
+ <div class="qlist" id="qList"></div>
+</div></section>
+
+<style>
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:22px}
+.rev .panel{border-top:6px solid var(--acc)}
+.rev ul{padding-inline-start:1.2em;margin:.5em 0 0;font-size:16px}
+footer{background:var(--band);color:#c8d0ea;padding:28px 0;margin-top:56px;font-size:14px}
+</style>
+<section class="sec" id="review"><div class="wrap">
+ <span class="tag">重點整理</span>
+ <h2>考前 1 分鐘複習</h2>
+ <div class="rev">
+  <div class="panel"><h3>著作權</h3><ul><li>完成著作即享有，不需登記</li><li>財產權：生前＋死後 50 年</li><li>人格權不能繼承、轉讓；財產權可以</li><li>主管機關：經濟部</li></ul></div>
+  <div class="panel"><h3>合理使用</h3><ul><li>教學、個人、非營利，在合理範圍內</li><li>播一小段 ✔，播整部 ✘</li><li>分享官方 MV 連結 ✔；下載盜版即使不分享也 ✘</li><li>考試試題不是著作權保護的標的</li></ul></div>
+  <div class="panel"><h3>4 種軟體</h3><ul><li>公用：無著作權、免費、可改</li><li>免費：有著作權、免費、不開源</li><li>共享：有著作權、試用後付費</li><li>自由：有著作權、開源、可銷售（GPL）</li></ul></div>
+  <div class="panel"><h3>創用CC</h3><ul><li>BY 姓名標示（預設）、NC 非商業性</li><li>ND 禁止改作、SA 相同方式分享</li><li>ND 與 SA 不能同時出現 → 共 6 種</li><li>CC0：不保留權利，不可撤回</li></ul></div>
+ </div>
+</div></section>
+<footer><div class="wrap">內容整理自《數位科技概論》第 10 章「智慧財產權與軟體授權」，供課堂學習使用。法律條文以課本內容為準，實際適用請參考經濟部智慧財產局公告。</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* CC icons */
+const ICON={
+ BY:'<circle cx="20" cy="11" r="4.2" fill="#fff"/><path d="M13 17h14v9h-3.5v8h-7v-8H13z" fill="#fff"/>',
+ NC:'<text x="20" y="27" text-anchor="middle" font-family="Red Hat Display,sans-serif" font-weight="900" font-size="20" fill="#fff">$</text><path d="M8 32L32 8" stroke="#fff" stroke-width="3.2"/>',
+ ND:'<rect x="10" y="14" width="20" height="4" fill="#fff"/><rect x="10" y="22" width="20" height="4" fill="#fff"/>',
+ SA:'<path d="M27.5 20a7.5 7.5 0 1 1-2.2-5.3" stroke="#fff" stroke-width="3.6" fill="none"/><path d="M29 9v8h-8z" fill="#fff"/>'
+};
+const NAME={BY:'姓名標示',NC:'非商業性',ND:'禁止改作',SA:'相同方式分享'};
+const EN={BY:'Attribution',NC:'Noncommercial',ND:'No Derivative Works',SA:'ShareAlike'};
+const DESC={BY:'使用時必須標示作者姓名，是預設要標示的標章',NC:'不能用在商業目的',ND:'不得改變、轉變或改作',SA:'若改作本著作，必須沿用原授權條款提供分享'};
+const ico=(k,s=40)=>`<svg width="${s}" height="${s}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#14193a" stroke="#fff" stroke-width="1.5"/>${ICON[k]}</svg>`;
+const badge=keys=>`<span style="display:inline-flex;gap:3px;align-items:center;vertical-align:middle" role="img" aria-label="${keys.map(k=>NAME[k]).join('-')}">${keys.map(k=>ico(k,30)).join('')}</span>`;
+const order=['BY','NC','ND','SA'];
+const sortK=a=>order.filter(k=>a.includes(k));
+
+/* rights game */
+const RIGHTS=[['公開發表權','人'],['重製權','財'],['姓名表示權','人'],['改作權','財'],['公開傳輸權','財'],['禁止不當修改權','人'],['出租權','財'],['公開展示權','財'],['公開播送權','財']];
+const rEl=$('#rChips');let rS=0;
+rEl.innerHTML=RIGHTS.map((r,i)=>`<div class="chip" id="rc${i}"><span class="n">${r[0]}</span><button data-i="${i}" data-v="人">著作人格權</button><button data-i="${i}" data-v="財">著作財產權</button><span class="fb"></span></div>`).join('');
+rEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,c=$('#rc'+i);if(c.classList.contains('ok')||c.classList.contains('no'))return;
+ const ok=b.dataset.v===RIGHTS[i][1];c.classList.add(ok?'ok':'no');if(ok)rS++;$('#rScore').textContent=rS;
+ c.querySelector('.fb').textContent=(ok?'✔ 正確！':'✘ 再想想：')+RIGHTS[i][0]+'屬於'+(RIGHTS[i][1]==='人'?'著作人格權，不能繼承或轉讓。':'著作財產權，可以轉讓或授權。');
+ c.querySelectorAll('button').forEach(x=>x.disabled=true)});
+
+/* legal cards */
+const LEGAL=[
+ ['把唱片公司在 YouTube 發布的「官方版MV」，用「分享」功能分享到臉書。',1,'合法。官方 MV 不是盜版，「分享」只是分享連結，並沒有重製影片。','課本 Q1'],
+ ['自己錄一段電影評論影片（只有自己的評論，沒有電影片段），分享到 Instagram。',1,'合法。影片中只有自己的評論，不含有版權的電影片段。','課本 Q2'],
+ ['拷貝家中的 DVD 電影，上傳到 Facebook 給大家看。',0,'不合法。散播電影會影響大家進電影院消費的意願，嚴重損害片商權益。','課本 Q3'],
+ ['下載網路上漂亮的圖片，編修後印成海報或卡片。',0,'不可以，已侵犯著作權。要使用網路圖片，必須先取得原作者授權。','課本 Q4'],
+ ['下載盜版卡通影片，但不分享、也不告訴別人。',0,'不合法。即使沒有分享，下載盜版品本身就違反著作權法。','課本 Q5'],
+ ['剪輯多部電影的精采片段，配上幽默旁白做成影片上傳，且未取得片商授權。',0,'不合法。真實案例中，知名網紅因此被認定侵犯 13 部電影版權而遭起訴。','課外閱讀'],
+ ['老師因教學需要，在課堂上播放一小段影片並進行討論，未對外公開。',1,'合法，屬於合理使用（第46條）。但若播放整部電影，可能超過合理範圍。','統測114'],
+ ['合法購買的軟體，為了保存而自己備份一份。',1,'合法（第59條）。但備份或修改後的程式不可以提供給他人使用。','第59條'],
+ ['開一間店，把買來的電腦遊戲程式出租給客人。',0,'不合法。依第60條，錄音及電腦程式等著作不得出租。','第60條'],
+ ['共享軟體試用期滿，上網找破解序號繼續使用。',0,'不合法。試用期滿須付費購買，用破解方式繼續使用會觸犯著作權法。','課本註'],
+ ['在電影院用手機拍攝電影內容，上傳到 IG 與好友分享。',0,'不合法。電影具有著作權，未經授權重製並公開傳輸。','本章習題17'],
+ ['把自己拍的跨年煙火影片放到 YouTube，並標註創用CC條款。',1,'合法。這是自己的作品，可以自由選擇授權方式分享。','本章習題17']
+];
+const lEl=$('#lCards');let lS=0;
+const drawL=()=>{lS=0;$('#lScore').textContent=0;$('#lTotal').textContent=LEGAL.length;
+ lEl.innerHTML=LEGAL.map((c,i)=>`<div class="panel lc" id="lc${i}"><span class="src">${c[3]}</span><div class="q">${c[0]}</div><div class="btns"><button data-i="${i}" data-v="1">✔ 合法</button><button data-i="${i}" data-v="0">✘ 不合法</button></div><div class="ans">${c[2]}</div></div>`).join('')};
+drawL();
+lEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,c=$('#lc'+i);if(c.classList.contains('done'))return;
+ const ok=+b.dataset.v===LEGAL[i][1];c.classList.add('done',ok?'right':'wrong');c.querySelector('.ans').textContent=(ok?'✔ 答對！':'✘ 答錯了。')+LEGAL[i][2];
+ if(ok){lS++;$('#lScore').textContent=lS}c.querySelectorAll('button').forEach(x=>x.disabled=true)});
+$('#lReset').addEventListener('click',drawL);
+
+/* software types */
+const TYPES=[
+ ['公用軟體','public domain software','#0b7a4b','已超過著作權保護期限或作者放棄著作權，使用者不須付費即可複製使用，甚至更改內容。',[['無著作權','n'],['免費複製使用','y']]],
+ ['免費軟體','freeware','#2350c8','由電腦公司或玩家基於興趣撰寫，不以營利為目的。具有著作權，但允許免費複製及使用。',[['有著作權','y'],['免費使用','y'],['不開放原始碼','n']]],
+ ['共享軟體','shareware','#d97706','又稱「試用版軟體」。採「先試用」策略，試用期間免費，期滿需付費購買才能合法使用。',[['有著作權','y'],['試用期免費','m'],['不開放原始碼','n']]],
+ ['自由軟體','free software','#e0115f','依自由軟體協會（FSF）GNU GPL 條款發布。具有著作權，但開放原始碼，可自由下載、散布、修改。',[['有著作權','y'],['開放原始碼','y'],['可銷售','m']]]
+];
+$('#types').innerHTML=TYPES.map(t=>`<div class="panel type" style="--c:${t[2]}"><h3>${t[0]}<small>${t[1]}</small></h3><p>${t[3]}</p><div class="flags">${t[4].map(f=>`<span class="${f[1]}">${f[0]}</span>`).join('')}</div></div>`).join('');
+
+const SORT=[
+ ['SQLite 資料庫軟體',0,'課本表 10-1 中，SQLite 是公用軟體的範例：不具有著作權。'],
+ ['Adobe Reader：有著作權，可免費下載使用，但不公開原始碼',1,'免費軟體：具有著作權，免費使用，但不開放原始碼。'],
+ ['Photoshop 7 天試用版',2,'共享軟體：試用期間免費，期滿需付費購買。'],
+ ['OpenOffice 的 Calc 電子試算表',3,'自由軟體：開放原始碼，Writer、Impress、Calc 都屬於自由軟體。'],
+ ['依 GPL 條款開放原始碼，使用者可重製、修改及散布',3,'GNU GPL 是自由軟體的授權條款。'],
+ ['作者已放棄著作權的程式，可自由複製甚至修改內容',0,'不具有著作權 → 公用軟體。'],
+ ['WinRAR：可先試用，之後應購買授權',2,'共享軟體：先試用、後付費。'],
+ ['Linux 作業系統',3,'Linux 開放原始碼，是自由軟體的代表。'],
+ ['Skype 通訊軟體',1,'課本表 10-1 中，Skype 是免費軟體的範例。'],
+ ['PaintShop Pro 30 天試用版',2,'試用版屬共享軟體；PaintShop Pro 本身是 Corel 的商業軟體，不是自由軟體。']
+];
+let sI=0,sS=0;
+const sBtns=$('#sBtns');sBtns.innerHTML=TYPES.map((t,i)=>`<button data-v="${i}">${t[0]}</button>`).join('');
+const drawS=()=>{const q=SORT[sI];$('#sNo').textContent=sI+1;$('#sQ').textContent=q[0];$('#sFb').textContent='';$('#sNext').hidden=true;sBtns.querySelectorAll('button').forEach(b=>{b.disabled=false;b.style.cssText=''})};
+drawS();
+sBtns.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const q=SORT[sI],ok=+b.dataset.v===q[1];
+ sBtns.querySelectorAll('button').forEach(x=>{x.disabled=true;if(+x.dataset.v===q[1])x.style.cssText='background:var(--okbg);border-color:var(--ok)'});
+ if(!ok)b.style.cssText='background:var(--badbg);border-color:var(--bad)';
+ if(ok){sS++;$('#sScore').textContent=sS}
+ $('#sFb').textContent=(ok?'✔ 正確！':'✘ 答案是「'+TYPES[q[1]][0]+'」。')+q[2];
+ const nx=$('#sNext');nx.hidden=false;nx.textContent=sI<SORT.length-1?'下一題 →':'再玩一次 ↺'});
+$('#sNext').addEventListener('click',()=>{if(sI<SORT.length-1)sI++;else{sI=0;sS=0;$('#sScore').textContent=0}drawS()});
+
+const VERS=[['零售版','FPP','軟體購買者',75,'單價較高','買到的是使用權而非所有權，不能轉售軟體。'],['隨機版','OEM','單一台電腦',45,'較便宜','只能安裝在搭配銷售的電腦上；電腦毀壞，使用權即消失。'],['大量授權版','VLK','某一單位人員（如學校）',25,'最便宜','通常有授權期間限制，過期即不能使用。'],['雲端版','訂閱','會員帳號',50,'包月或包年','透過網路下載或線上使用，超過授權期限即不能再使用。']];
+$('#vers').innerHTML=VERS.map(v=>`<div class="panel ver"><h3>${v[0]} <small style="font:700 14px 'Red Hat Display';color:var(--soft)">${v[1]}</small></h3><p><b>授權對象：</b>${v[2]}</p><div class="price" aria-hidden="true"><i style="width:${v[3]}%"></i></div><p><b>價格：</b>${v[4]}</p><p>${v[5]}</p></div>`).join('');
+
+/* CC */
+$('#ccel').innerHTML=order.map(k=>`<div class="panel">${ico(k,52)}<div><b>${NAME[k]}</b><small>${k}</small><p>${DESC[k]}</p></div></div>`).join('');
+let sel=['BY'];
+const tog=$('#tog');
+const drawTog=()=>{tog.innerHTML=order.map(k=>{const on=sel.includes(k),dis=k==='BY'||(k==='ND'&&sel.includes('SA'))||(k==='SA'&&sel.includes('ND'));
+ return `<button data-k="${k}" aria-pressed="${on}" ${dis?'disabled':''}>${ico(k,34)}${NAME[k]}<span class="sw">${k==='BY'?'必選':on?'已選':dis?'與'+(k==='ND'?'相同方式分享':'禁止改作')+'衝突':'點選加入'}</span></button>`}).join('');drawRes()};
+const drawRes=()=>{const k=sortK(sel),nc=k.includes('NC'),nd=k.includes('ND'),sa=k.includes('SA');
+ $('#result').innerHTML=`<div>${badge(k)}</div><div class="lic">${k.map(x=>NAME[x]).join('－')}</div><div class="code">CC ${k.join('-')}</div>
+ <ul class="can"><li>✔ 可以重製、散布、傳輸，但<b>必須標示作者姓名</b></li><li>${nc?'✘ 不能用於商業目的':'✔ 可以商業利用'}</li><li>${nd?'✘ 不得改作（不能翻譯、剪輯、改編）':'✔ 可以改作'}</li>${sa?'<li>↺ 改作後必須以<b>相同授權條款</b>分享</li>':''}</ul>`};
+tog.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const k=b.dataset.k;sel=sel.includes(k)?sel.filter(x=>x!==k):[...sel,k];drawTog()});
+const SIX=[['BY'],['BY','ND'],['BY','SA'],['BY','NC'],['BY','NC','SA'],['BY','NC','ND']];
+$('#six').innerHTML=SIX.map((s,i)=>`<button data-i="${i}">${badge(s)}<span>${s.map(x=>NAME[x]).join('－')}</span></button>`).join('');
+$('#six').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=[...SIX[b.dataset.i]];drawTog();$('#result').scrollIntoView({block:'nearest'})});
+drawTog();
+
+/* quiz */
+const B=badge;
+const Q=[
+ ['exam','統測114','下列哪一個情境屬於著作權中的「合理使用」？',['下載一部院線電影並上傳到自己的網站，供大眾免費觀看','為朋友的商業網站置放一首受版權保護的歌曲，當作背景音樂','在課堂上播放一小段影片片段，並用於教學討論，且未對外公開','將一張知名攝影師的作品做細微修改後，用於自己的商業網站首頁'],2,'教學需要、在合理範圍內、未對外公開，屬合理使用（第46條）。其他選項都涉及散布或商業利用。'],
+ ['exam','統測114','某人憑一己之力開發出一套新遊戲，在未向相關機關登記前，該作品受我國下列何項法規保護？',['商標法','專利法','著作權法','個人資料保護法'],2,'著作人完成著作時即享有著作權，不需登記（第10條）；商標與專利則須申請註冊。'],
+ ['exam','統測114','小明與阿美在共同撰寫學習歷程檔案的小論文時，應如何合法使用他人創作的內容？',['只要不作商業用途即可隨意使用','隨意修改內容再標註自己的名字','使用翻譯工具重新表述後可視為原創','引用時標明來源並符合合理使用範圍'],3,'合法引用要標明出處，且在合理使用範圍內。翻譯屬於「改作」，不會變成自己的原創。'],
+ ['exam','統測114','下列行為何者不違反著作權法？',['影印全書僅供個人使用','蒐集社群網路美圖出版販售','購買與使用他人破解的軟體序號','下載與列印公務人員高等考試試題供朋友參考'],3,'依法令舉行的考試試題，依著作權法不屬於著作權保護的標的，可以自由利用。影印全書已超出合理範圍。'],
+ ['exam','統測114','假設警政署有任務①撰寫程式抓取網路資料、②發行報案APP、③製作宣傳影片、④協助署長製作月會簡報。下列敘述何者正確？',['任務①撰寫之程式屬於自由軟體，開放原始碼修改權','任務②發行之報案APP開放免費使用，屬於免費軟體','任務③製作之影片屬於公共財產權，可公開展示與傳播','任務④製作之簡報以私有軟體產出，故該私有軟體開發商擁有著作權'],1,'開放免費使用但未開放原始碼的 APP 屬於免費軟體。自己寫的程式不會自動成為自由軟體；用某軟體做出的簡報，著作權屬於製作者，不屬於軟體開發商。'],
+ ['exam','統測113','有關軟體的敘述，下列哪一些正確？①Adobe Reader是免費軟體 ②OpenOffice是自由軟體 ③自由軟體不須買賣都能免費自由使用 ④公用軟體不具有著作權，使用者不須付費即可複製使用',['①②③','①②④','①③④','②③④'],1,'③錯誤：自由軟體可以銷售，不一定免費。'],
+ ['exam','統測113','下列創用CC授權標章所代表之授權條款為何？　'+B(['BY','NC','ND']),['姓名標示、非商業性、禁止改作','姓名標示、不限制商業性、禁止改作','姓名標示、非商業性、相同方式分享','姓名標示、不限制商業性、相同方式分享'],0,'人形＝姓名標示、劃掉的 $＝非商業性、等號＝禁止改作。'],
+ ['exam','統測114','某人計劃釋出自行設計的一套軟體，將採行姓名標示、非商業性、禁止改作，應使用下列哪個創用CC標示？',[B(['BY','NC','SA']),B(['BY','ND']),B(['BY','NC']),B(['BY','NC','ND'])],3,'需要 BY（姓名標示）＋NC（非商業性）＋ND（禁止改作）三個標章。'],
+ ['exam','統測112','陳生將畫作採用創用CC釋出，希望利用人依指定方式表彰姓名、用於非商業性用途、以相同方式分享。應標示何種授權條款？',[B(['BY','NC','SA']),B(['BY','NC','ND']),B(['BY','SA']),B(['BY','ND'])],0,'姓名標示（BY）＋非商業性（NC）＋相同方式分享（SA）。'],
+ ['exam','統測112','若有一套軟體依據通用公共授權條款（GPL）開放原始碼，使用者亦可以重製、修改及散布，此軟體歸類為？',['自由軟體','共享軟體','免費軟體','公用軟體'],0,'GNU GPL 是自由軟體協會提出的條款，自由軟體開放原始碼。'],
+ ['exam','統測111','下列哪一種軟體類型為免費且不具有著作權？',['免費軟體（Freeware）','共享軟體（Shareware）','自由軟體（Free Software）','公用軟體（Public Domain Software）'],3,'公用軟體已超過保護期限或作者放棄著作權，因此不具有著作權。'],
+ ['exam','統測112','關於自由軟體的敘述，下列何者正確？',['受著作權保護且一定都是免費的','Keynote屬於自由軟體性質的簡報軟體','Calc屬於自由軟體性質的電子試算表軟體','PaintShop Pro屬於自由軟體性質的影像處理軟體'],2,'自由軟體可銷售，不一定免費；Keynote（Apple）、PaintShop Pro（Corel）都是商業軟體；Calc 屬於 OpenOffice，是自由軟體。'],
+ ['exam','統測112','關於「公眾領域貢獻宣告」（CC0）之敘述，何者錯誤？',['CC0是一種「不保留權利」的授權選擇，任何人都可以使用該作品','CC0能讓權利人選擇不受著作權以及資料庫相關法律保護的方式','改作CC0釋出作品時，必須標示姓名，授權要素與CC條款皆相同','CC0是不可以撤回的，意即授權後，事後不得對該作品再主張權利'],2,'CC0 不保留權利，使用或改作時都不需要標示姓名。'],
+ ['exam','統測110','創用CC有四個授權要素，下列哪項組合不能同時出現在授權條款中？',[B(['ND'])+'＋'+B(['SA'])+' 禁止改作＋相同方式分享',B(['NC'])+'＋'+B(['ND'])+' 非商業性＋禁止改作',B(['BY'])+'＋'+B(['NC'])+' 姓名標示＋非商業性',B(['BY'])+'＋'+B(['ND'])+' 姓名標示＋禁止改作'],0,'「禁止改作」不准改作，「相同方式分享」是規範改作後怎麼分享，兩者互相矛盾。'],
+ ['book','10-1 節練習','從網路中下載 mp3 音樂，應特別注意下列哪個問題？',['要先拷貝傳送給好朋友分享','燒錄到光碟上以防遺失','使用學校的網路下載','取得合法的使用權'],3,'下載前要確認來源合法，取得合法的使用權。'],
+ ['book','10-1 節練習','依著作權法之規定，著作財產權存續於著作人生存期間及死亡後幾年？',['15年','30年','50年','100年'],2,'著作財產權：生存期間＋死亡後 50 年（第30條）。'],
+ ['book','10-2 節練習','下列哪一種創用CC授權條款並不存在？',[B(['BY','NC']),B(['BY','ND','SA']),B(['BY','NC','SA']),B(['BY','ND'])],1,'「禁止改作」與「相同方式分享」相互抵觸，所以不會同時出現。'],
+ ['book','10-2 節練習','攝影師阿宏將照片貼在社群網站，並標示 '+B(['BY','NC','ND'])+' 授權。我們可以如何使用？',['將照片轉寄給朋友，並註明拍攝者為阿宏','將照片集結成冊賣給出版社','合成數張照片，以作為自己社群網站的背景','擷取照片中人物，作為銷售用書籍的封面插圖'],0,'可以標示姓名分享；但不能商業利用（B、D），也不能改作（C 合成、D 擷取）。'],
+ ['book','10-2 節練習','軟體具有著作權，在試用期間不必付費即可複製和使用，但試用期滿需付費購買才可繼續使用，這是哪一類軟體？',['公用軟體','免費軟體','共享軟體','自由軟體'],2,'共享軟體又稱「試用版軟體」。'],
+ ['book','本章習題1','以下何者為著作權法所容許的拷貝行為？',['因遺失之故而拷貝同學的音樂MV','幫別人全本影印','影印畢書盡的照片廉價出售','為作備份而拷貝電腦程式'],3,'合法擁有軟體者，可為保存而複製（第59條）。'],
+ ['book','本章習題2','下列何者是符合著作權的行為？',['與好友分享MP3檔案','在網路張貼自己的心情故事','蒐集他人精美網頁集冊出售','在網站上張貼別人的奇文妙語'],1,'自己的作品，可以自由發表。'],
+ ['book','本章習題3','政興在社群網站發表自己創作的武俠小說，他從何時開始擁有小說的著作權？',['通過經濟部智慧財產局核可後','小說上傳至社群網站後','小說出版後','小說著作完成後'],3,'著作完成時即享有著作權。'],
+ ['book','本章習題4','請問著作權法要保護的是？',['一般人知的權利','人類腦力辛勤創作的結晶','資訊使用者使用資訊的權益','消費者消費的權益'],1,'智慧財產是腦力勞動的結晶。'],
+ ['book','本章習題5','一名婦女用 P2P 軟體下載 24 首有版權的歌曲並分享給網友，被判賠巨額罰款。她觸犯了何種法令？',['公司法','著作權法','專利法','商標法'],1,'未經授權重製與散布音樂，違反著作權法。'],
+ ['book','本章習題6','下列何者是智慧財產權正確的使用觀念？',['使用盜版光碟（大補帖）安裝軟體','拷貝同學的電腦程式檔，繳交作業','下載試用版軟體加以破解，才可以永久使用','架設網站時，所使用的版權圖片需經過授權'],3,'使用有版權的圖片，要先取得授權。'],
+ ['book','本章習題7','哪一個授權條款允許重製、散布、傳輸（包括商業性利用），但不得修改，且必須標示姓名？',[B(['BY','NC']),B(['BY','ND']),B(['BY','SA']),B(['BY','NC','ND'])],1,'可商業利用 → 沒有 NC；不得修改 → ND；標示姓名 → BY。'],
+ ['book','本章習題8','下列關於軟體授權的敘述，何者錯誤？',['通常商業軟體是需要經過註冊授權後才能合法使用','通常免費軟體的開發者不開放原始碼，但可免費使用','自由軟體是可以免費取用，沒有著作權而可以自由修改後註冊專利','共享軟體的開發者不開放原始碼，允許使用者不用付費就能試用'],2,'自由軟體仍具有著作權。'],
+ ['book','本章習題9','有關創用CC授權條款的標示，下列何種授權組合不存在？',['姓名標示、相同方式分享、禁止改作','姓名標示、相同方式分享','姓名標示、非商業性、相同方式分享','姓名標示、非商業性、禁止改作'],0,'相同方式分享與禁止改作不能同時出現。'],
+ ['book','本章習題10','「創用CC條款」是用來標示？',['著作的授權方式','在網路發言應遵守的禮儀','著作物的年分','與著作人取得聯絡的方法'],0,'創用CC以標章與文字標示著作的授權範圍。'],
+ ['book','本章習題11','有關免費軟體及自由軟體的敘述，何者正確？',['免費軟體和自由軟體都需付費才能使用','自由軟體不具有著作權','免費軟體僅供一般人使用，自由軟體則供企業使用','自由軟體一定開放原始碼'],3,'開放原始碼是自由軟體的核心特色。'],
+ ['book','本章習題12','下列有關共享軟體之敘述，何者正確？',['一般會有試用時間或功能限制','使用者可破解程式供自己永久使用','使用者可更改軟體內容再販售','作者必須將版權開放與使用者共享'],0,'共享軟體通常限制試用期或功能，期滿要付費。'],
+ ['book','本章習題16','OpenOffice 是自由軟體，Microsoft Office 屬於專利軟體。下列比較何者錯誤？',['自由軟體與專利軟體都保有著作權','自由軟體可以自由複製、散布及修改，專利軟體則不行','自由軟體有開放原始碼，專利軟體則無','專利軟體通常須付費購買才能使用；自由軟體則是一種完全免費的軟體'],3,'自由軟體也可以販售，不一定完全免費。'],
+ ['book','本章習題17','羅密歐做了4件事：①把自己拍的風景照傳到LINE ②在電影院拍電影上傳IG ③把自己拍的煙火影片放YouTube並標CC ④把買的CD音樂上傳臉書供人下載。哪些觸法？',['皆無觸法','①③','②④','①②④'],2,'②未經授權重製並傳輸電影；④散布有版權的音樂。①③都是自己的作品。'],
+ ['book','本章習題18','羅密歐想將煙火影片標註為「姓名標示－相同方式分享」，可以使用哪個標章？',[B(['BY','NC']),B(['BY','SA']),B(['BY','ND']),B(['BY','NC','SA'])],1,'姓名標示（BY）＋相同方式分享（SA）。']
+];
+let filt='all';const st={};
+const qList=$('#qList');
+const L='ABCD';
+const drawQ=()=>{
+ const items=Q.map((q,i)=>[q,i]).filter(([q,i])=>filt==='all'||q[0]===filt||(filt==='wrong'&&st[i]!==undefined&&st[i]!==q[4]));
+ qList.innerHTML=items.length?items.map(([q,i])=>{const a=st[i],done=a!==undefined&&filt!=='wrong';
+  return `<div class="panel qi ${done?'done':''}" id="q${i}"><div class="meta"><span class="${q[0]==='exam'?'ex':''}">${q[1]}</span></div><div class="qt">${q[2]}</div>
+  <div class="opts">${q[3].map((o,j)=>`<button data-q="${i}" data-j="${j}" ${done?'disabled':''} class="${done?(j===q[4]?'c':j===a?'w':''):''}"><b>(${L[j]})</b>${o}</button>`).join('')}</div>
+  <div class="exp">${done?(a===q[4]?'✔ 答對了！':'✘ 正確答案是 ('+L[q[4]]+')。'):''}${q[5]}</div></div>`}).join(''):'<div class="panel">太棒了，目前沒有答錯的題目！</div>';
+ stat()};
+const stat=()=>{const ks=Object.keys(st),c=ks.filter(i=>st[i]===Q[i][4]).length;$('#qStat').textContent=`已作答 ${ks.length} / ${Q.length}　答對 ${c} 題`;$('#qProg').style.width=ks.length/Q.length*100+'%'};
+qList.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(!b||b.disabled)return;const i=+b.dataset.q,j=+b.dataset.j,q=Q[i];st[i]=j;
+ const box=$('#q'+i);box.classList.add('done');box.querySelectorAll('button').forEach((x,k)=>{x.disabled=true;if(k===q[4])x.classList.add('c');else if(k===j)x.classList.add('w')});
+ box.querySelector('.exp').innerHTML=(j===q[4]?'✔ 答對了！':'✘ 正確答案是 ('+L[q[4]]+')。')+q[5];stat()});
+$('#qFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='qReset'){for(const k in st)delete st[k]}else{filt=b.dataset.f;$('#qFilter').querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ if(filt==='wrong'){for(const k in st)if(st[k]!==Q[k][4]);}drawQ()});
+drawQ();
+}
+</script>
+</body>
+</html>
